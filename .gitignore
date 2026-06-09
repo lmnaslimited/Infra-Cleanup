@@ -1,0 +1,10 @@
+node_modules/
+dist/
+
+logs/*
+!logs/.gitkeep
+
+reports/*
+!reports/.gitkeep
+
+.env
